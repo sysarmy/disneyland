@@ -13,12 +13,12 @@ jobs:
     name: Update Sysarmy's calendar with current events
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       - name: Setup Python
-        uses: actions/setup-python@v3
+        uses: actions/setup-python@v7
         with:
-          python-version: "3.10.4"
+          python-version: "3.14"
 
       - name: Install required Python packages
         run: |
